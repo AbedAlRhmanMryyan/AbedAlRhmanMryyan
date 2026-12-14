@@ -28,7 +28,7 @@
 
 <p align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=425B9A&center=true&vCenter=true&repeat=true&width=900&lines=Full+Stack+Developer;Web+Developer;"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=425B9A&center=true&vCenter=true&repeat=true&width=900&lines=MOBILE; SOFTWARE;DEVELOPER;"/>
 
 </p>
 
