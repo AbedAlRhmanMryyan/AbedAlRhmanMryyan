@@ -43,7 +43,7 @@ Name: AbedAlRhman Mryyan
 Username: AbedAlRhmanMryyan
 Location: Jordan
 Postion: Computer Engineer
-Role : full stack Developer
+Role : MOBILE & SOFTWARE DEVELOPER
 Graduated since : 2026
 focus:
   - full stack development
